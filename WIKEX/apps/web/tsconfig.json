@@ -1,0 +1,6 @@
+{
+  "extends": "@wikex/config/tsconfig/next",
+  "compilerOptions": {
+    "baseUrl": "."
+  }
+}

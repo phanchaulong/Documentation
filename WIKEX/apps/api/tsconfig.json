@@ -1,0 +1,3 @@
+{
+  "extends": "@wikex/config/tsconfig/node"
+}

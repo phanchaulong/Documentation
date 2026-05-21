@@ -1,0 +1,18 @@
+{
+  "name": "@wikex/api",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "payload dev",
+    "build": "payload build",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@payloadcms/next": "^3.0.0",
+    "@wikex/types": "workspace:*",
+    "@wikex/utils": "workspace:*",
+    "graphql": "^16.0.0",
+    "payload": "^3.0.0"
+  }
+}
